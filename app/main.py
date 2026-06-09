@@ -29,6 +29,10 @@ app = FastAPI(
     description="Day1 산출물 — LangChain/CrewAI를 노출하는 FastAPI",
     version="1.0.0",
 )
+print("-----------------------------------------")
+print("Swagger UI: http://localhost:8000/docs")
+print("ReDoc: http://localhost:8000/redoc")
+print("-----------------------------------------")
 
 # 미들웨어 — 등록 순서 역순으로 실행됩니다
 app.add_middleware(
